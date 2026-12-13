@@ -1,0 +1,27 @@
+[project]
+name = "data-agentic-de-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sahilmurti07", email = "sahilmurti18@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "apache-airflow>=3.3.2",
+    "databricks-sdk>=0.47.0",
+    "dbt-core>=1.12.5",
+    "dbt-databricks>=1.10.9",
+]
+
+[project.scripts]
+data-agentic-de-project = "data_agentic_de_project:main"
+
+[build-system]
+requires = ["uv_build>=0.12.16,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "airflow",
+]

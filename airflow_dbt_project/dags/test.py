@@ -1,10 +1,11 @@
 
 from databricks.sdk import WorkspaceClient
 import time
+import os
 
 ws = WorkspaceClient(
-    host="https://dbc-70a4493d-4d3e.cloud.databricks.com",
-    token="dapi248c2071a1aa9295d2db89348cbd9484"
+    host=os.environ["DATABRICKS_HOST"],
+    token=os.environ["DATABRICKS_TOKEN"],
 )
 job_trigger = ws.jobs.run_now(job_id=565619473391434)
 

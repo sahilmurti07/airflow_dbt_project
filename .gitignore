@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local credentials and generated artifacts
+.env
+.env.*
+profiles.yml
+.user.yml
+target/
+dbt_packages/
+logs/
+__pycache__/
+*.pyc
