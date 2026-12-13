@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/walmart-project-banner.svg" alt="Walmart Data Engineering Project - Databricks, dbt, and Apache Airflow" width="100%">
+</p>
+
 # Walmart Data Engineering Project — Databricks + dbt + Airflow
 
 An end-to-end ELT pipeline for Walmart retail data (orders, order items, customers, employees, stores, products). Raw CSVs are ingested into Databricks with Auto Loader, landed as Bronze Delta tables in Unity Catalog, then transformed through Silver and Gold layers with dbt. The entire workflow is orchestrated by an Apache Airflow DAG that triggers the Databricks ingestion job via the Databricks SDK and runs every dbt stage in order.

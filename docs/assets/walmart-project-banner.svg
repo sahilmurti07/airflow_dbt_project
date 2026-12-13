@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Walmart Data Engineering Project</title>
+  <desc id="desc">A Databricks, dbt, and Apache Airflow data pipeline banner</desc>
+  <rect width="1200" height="300" rx="24" fill="#102A43"/>
+  <circle cx="112" cy="150" r="58" fill="#FFC220"/>
+  <g fill="#102A43">
+    <circle cx="112" cy="150" r="15"/>
+    <rect x="108" y="92" width="8" height="42" rx="4" transform="rotate(0 112 150)"/>
+    <rect x="108" y="166" width="8" height="42" rx="4" transform="rotate(0 112 150)"/>
+    <rect x="108" y="92" width="8" height="42" rx="4" transform="rotate(60 112 150)"/>
+    <rect x="108" y="166" width="8" height="42" rx="4" transform="rotate(60 112 150)"/>
+    <rect x="108" y="92" width="8" height="42" rx="4" transform="rotate(120 112 150)"/>
+    <rect x="108" y="166" width="8" height="42" rx="4" transform="rotate(120 112 150)"/>
+  </g>
+  <text x="205" y="135" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">Walmart Data Engineering</text>
+  <text x="205" y="196" fill="#FFC220" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600">Databricks  •  dbt  •  Apache Airflow</text>
+  <text x="205" y="238" fill="#BCCCDC" font-family="Arial, Helvetica, sans-serif" font-size="20">Auto Loader  →  Delta Bronze  →  Silver  →  Gold</text>
+</svg>
