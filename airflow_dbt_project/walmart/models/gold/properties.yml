@@ -1,0 +1,107 @@
+models:
+  - name: fact_orders
+    columns:
+      - name: order_item_id
+        data_tests:
+          - not_null
+      - name: order_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('emp_orders')
+                field: order_id
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('emp_customers')
+                field: customer_id
+      - name: product_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('emp_products')
+                field: product_id
+      - name: store_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('emp_store')
+                field: store_id
+      - name: employee_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('emp_employees')
+                field: employee_id
+      - name: quantity
+        data_tests:
+          - not_null
+          - non_negative
+      - name: unit_price
+        data_tests:
+          - not_null
+          - non_negative
+      - name: line_amount
+        data_tests:
+          - not_null
+          - non_negative
+      - name: total_amount
+        data_tests:
+          - not_null
+          - non_negative
+    data_tests:
+      - unique_combination:
+          arguments:
+            combination_of_columns:
+              - order_item_id
+              - employee_id
+
+  - name: emp_order_items
+    columns:
+      - name: order_item_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: emp_orders
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+      - name: order_item_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: emp_customers
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: emp_employees
+    columns:
+      - name: employee_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: emp_products
+    columns:
+      - name: product_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: emp_store
+    columns:
+      - name: store_id
+        data_tests:
+          - not_null
+          - unique
