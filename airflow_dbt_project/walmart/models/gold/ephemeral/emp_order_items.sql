@@ -1,16 +1,11 @@
 select 
 distinct
-customer_id,
-customer_first_name,
-customer_last_name,
-customer_email,
-customer_phone,
-customer_city,
-customer_province,
-customer_country,
-customer_created_timestamp,
-customer_updated_timestamp,
-customer_active,
-customer_processed_at,
-current_timestamp() as customer_gold_processed_at
+order_item_id,
+order_item_created_timestamp,
+order_item_updated_timestamp,
+order_item_active,
+order_item_processed_at,
+current_timestamp() as order_item_gold_processed_at
+
+
 from {{ref("obt_b")}}
